@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NM— Women's Leadership & Empowerment</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body.pastel-background {
+            width: 100%;
+            min-height: 100vh;
+            margin: 0;
+            font-family: Georgia, "Times New Roman", serif;
+            color: #bd467d;
+            background-color: #f7e5c4;
+            background-image:
+                radial-gradient(circle at 22% 25%, rgba(245, 183, 166, 0.85), transparent 55%),
+                radial-gradient(circle at 82% 18%, rgba(215, 196, 227, 0.75), transparent 50%),
+                radial-gradient(circle at 25% 82%, rgba(203, 229, 220, 0.8), transparent 55%),
+                radial-gradient(circle at 80% 85%, rgba(243, 203, 180, 0.8), transparent 55%),
+                linear-gradient(135deg, #f5b7a6 0%, #f7e5c4 50%, #d7c4e3 100%);
+        }
+
+        /* Classical Editorial Navigation */
+        .navbar-editorial {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 820px;
+            margin: 0 auto 35px auto;
+            padding: 22px 24px;
+            background: rgba(255, 255, 255, 0.45);
+            backdrop-filter: blur(8px);
+            border-bottom: 1.5px solid rgba(92, 17, 52, 0.25);
+        }
+
+        .navbar-editorial .logo {
+            color: rgb(92, 17, 52);
+            font-weight: bold;
+            font-size: 1.35rem;
+            text-decoration: none;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .navbar-editorial .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 24px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar-editorial .nav-links a {
+            text-decoration: none;
+            color: rgb(92, 17, 52);
+            font-size: 0.95rem;
+            letter-spacing: 1px;
+            padding-bottom: 4px;
+            border-bottom: 1.5px solid transparent;
+            transition: border-color 0.3s ease, color 0.3s ease;
+        }
+
+        .navbar-editorial .nav-links a:hover,
+        .navbar-editorial .nav-links a.active {
+            color: #2b0818;
+            border-bottom: 1.5px solid rgb(92, 17, 52);
+        }
+
+        /* Centered Headline Link */
+        .center-box {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        a.my-link {
+            font-size: 1.8rem;
+            font-weight: normal;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            text-decoration: none;
+            color: rgb(92, 17, 52);
+            border-bottom: 1px solid rgba(92, 17, 52, 0.4);
+            padding-bottom: 6px;
+            transition: color 0.3s ease, border-color 0.3s ease;
+            cursor: pointer;
+        }
+
+        a.my-link:hover {
+            color: #2b0818;
+            border-bottom-color: #2b0818;
+        }
+
+        /* Classical Manifesto Card */
+        #section2 {
+            padding: 36px 40px;
+            max-width: 520px;
+            background-color: rgb(92, 17, 52);
+            color: #fdf6ec;
+            margin: 0 auto;
+            border: 1px solid #d4af37;
+            border-radius: 6px;
+            box-shadow: 0 12px 30px rgba(59, 18, 37, 0.18);
+            line-height: 1.8;
+            font-size: 1.05rem;
+            transition: opacity 0.25s ease;
+        }
+
+        #section2 p {
+            margin: 0 0 14px 0;
+        }
+
+        #section2 p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Refined Input & Join Controls */
+        .join-container {
+            text-align: center;
+            margin: 30px auto;
+        }
+
+        input {
+            display: inline-block;
+            padding: 12px 16px;
+            font-family: Georgia, serif;
+            font-size: 0.95rem;
+            width: 240px;
+            color: rgb(92, 17, 52);
+            background-color: rgba(255, 255, 255, 0.85);
+            border: 1px solid rgba(92, 17, 52, 0.45);
+            border-radius: 4px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        input::placeholder {
+            color: rgba(92, 17, 52, 0.6);
+            font-style: italic;
+        }
+
+        input:focus {
+            background-color: #ffffff;
+            border-color: rgb(92, 17, 52);
+            box-shadow: 0 0 8px rgba(92, 17, 52, 0.2);
+            outline: none;
+        }
+
+        .join-btn {
+            padding: 12px 22px;
+            margin-left: 8px;
+            font-family: Georgia, serif;
+            font-size: 0.95rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #fdf6ec;
+            background-color: rgb(92, 17, 52);
+            border: 1px solid #d4af37;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .join-btn:hover {
+            background-color: #3b1225;
+        }
+
+        #welcome-message {
+            margin-top: 16px;
+            font-size: 1.05rem;
+            font-style: italic;
+            color: rgb(92, 17, 52);
+            min-height: 24px;
+        }
+    </style>
+</head>
+
+<body class="pastel-background">
+
+    <nav class="navbar-editorial">
+        <a href="#" class="logo">SHE RISES</a>
+        <ul class="nav-links">
+            <li><a href="#" class="active" data-tab="mission">Mission</a></li>
+            <li><a href="#" data-tab="leadership">Leadership</a></li>
+            <li><a href="#" data-tab="stories">Stories</a></li>
+            <li><a href="#" data-tab="community">Community</a></li>
+        </ul>
+    </nav>
+
+    <div class="center-box">
+        <a class="my-link" id="headline-toggle" href="#">Empowered Women Empower Women</a>
+    </div>
+
+    <div id="section2">
+        <p>
+            She walks into every room with purpose and grace, balancing a sharp intellect with quiet resilience.
+        </p>
+        <p>
+            Her standards are rooted in integrity, and her work ethic speaks louder than doubt ever could.
+        </p>
+        <p>
+            She turns setbacks into strategy—leading with empathy, lifting others as she climbs, and building a legacy on her own terms.
+        </p>
+    </div>
+
+    <div class="join-container">
+        <input type="text" id="member-name" placeholder="Enter your name to join">
+        <button class="join-btn" id="join-btn">Join</button>
+        <p id="welcome-message"></p>
+    </div>
+
+    <script>
+        // 1. Personalized Welcome Message on Join
+        const nameInput = document.getElementById("member-name");
+        const joinBtn = document.getElementById("join-btn");
+        const welcomeMessage = document.getElementById("welcome-message");
+
+       function handleJoin() {
+    const name = nameInput.value.trim();
+    if (name === "") {
+        welcomeMessage.textContent = "Please enter your name to join the circle.";
+        return;
+    }
+    welcomeMessage.textContent = "Welcome to NM. Your voice and leadership belong here.";
+    nameInput.value = "";
+}
+
+        joinBtn.addEventListener("click", handleJoin);
+        nameInput.addEventListener("keypress", function (event) {
+            if (event.key === "Enter") {
+                handleJoin();
+            }
+        });
+
+        // 2. Interactive Headline Quote Cycler
+        const headlines = [
+            "Empowered Women Empower Women",
+            "Grace in Vision, Strength in Action",
+            "Redefining Leadership on Our Own Terms",
+            "Where Ambition Meets Sisterhood"
+        ];
+        let headlineIndex = 0;
+        const headlineLink = document.getElementById("headline-toggle");
+
+        headlineLink.addEventListener("click", function (event) {
+            event.preventDefault();
+            headlineIndex = (headlineIndex + 1) % headlines.length;
+            headlineLink.textContent = headlines[headlineIndex];
+        });
+
+        // 3. Navigation Tab Switcher for #section2
+        const tabContent = {
+            mission: [
+                "She walks into every room with purpose and grace, balancing a sharp intellect with quiet resilience.",
+                "Her standards are rooted in integrity, and her work ethic speaks louder than doubt ever could.",
+                "She turns setbacks into strategy—leading with empathy, lifting others as she climbs, and building a legacy on her own terms."
+            ],
+            leadership: [
+                "True leadership is measured not by authority, but by the doors we hold open for the women coming after us.",
+                "From boardrooms to classrooms, she leads with clarity, preparation, and unwavering conviction."
+            ],
+            stories: [
+                "Every milestone began with a woman who decided her voice deserved to be heard.",
+                "Explore journeys of resilience, mentorship, and bold reinvention across generations."
+            ],
+            community: [
+                "A global network of thinkers, creators, educators, and pioneers committed to mutual growth.",
+                "Enter your name below to join our next mentorship roundtable and fellowship."
+            ]
+        };
+
+        const navLinks = document.querySelectorAll(".nav-links a");
+        const section2 = document.getElementById("section2");
+
+        navLinks.forEach(function (link) {
+            link.addEventListener("click", function (event) {
+                event.preventDefault();
+
+                navLinks.forEach(item => item.classList.remove("active"));
+                this.classList.add("active");
+
+                const selectedTab = this.getAttribute("data-tab");
+                const paragraphs = tabContent[selectedTab];
+
+                section2.innerHTML = paragraphs.map(text => `<p>${text}</p>`).join("");
+            });
+        });
+    </script>
+
+</body>
+</html>
